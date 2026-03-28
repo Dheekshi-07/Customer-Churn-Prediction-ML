@@ -1,2 +1,25 @@
-# Customer-Churn-Prediction-ML
-Machine Learning project to predict customer churn using classification model. Built using Python, Pandas and Scikit-learn.
+Customer Churn Prediction
+
+
+Project Description
+
+This project predicts customer churn using machine learning.
+
+
+Tools Used
+
+* Python
+* Pandas
+* Scikit-learn
+
+
+Steps
+
+* Data preprocessing
+* Model training
+* Prediction
+
+
+ Output
+
+The model predicts customers likely to churn with accuracy score.
